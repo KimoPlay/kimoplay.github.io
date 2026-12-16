@@ -26,5 +26,5 @@ footer{color:var(--muted);font-size:13px;text-align:center;margin-top:26px}
 .game{display:flex;gap:16px;align-items:center;background:var(--paper);border:1px solid var(--line);border-radius:16px;padding:16px}
 .game img{width:84px;height:84px;border-radius:19px}
 @media (max-width:520px){main{padding:22px 18px}h1{font-size:24px}}
-.ic{display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;flex:none;border-radius:15px;background:#F08A6C;font-size:38px;box-shadow:0 2px 8px rgba(74,52,38,.18)}
+.ic{object-fit:cover;display:inline-flex;align-items:center;justify-content:center;width:64px;height:64px;flex:none;border-radius:15px;background:#F08A6C;font-size:38px;box-shadow:0 2px 8px rgba(74,52,38,.18)}
 .game .ic{width:84px;height:84px;border-radius:19px;font-size:50px}
