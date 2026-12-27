@@ -35,7 +35,7 @@
 <header class="top"><span class="kick">Shop</span><p class="h1 wob">Squishy things for <em>your</em> real life.</p><div class="chips" id="ch"></div></header>
 <div class="cols" id="cols"></div>
 <div class="dim" id="dim"></div>
-<div class="sheet" id="sh"><button class="x" id="sx">Close</button><img id="si" alt=""><div><span class="kick" id="sc"></span><h2 id="st"></h2><span class="pr" id="sp"></span><p id="dd"></p><button class="want" id="sw">I want one</button></div></div>
+<div class="sheet" id="sh"><button class="x" id="sx">Close</button><img id="si" alt=""><div><span class="kick" id="sc"></span><h2 id="st"></h2><span class="pr" id="sp"></span><p id="dd"></p></div></div>
 <script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/data.js"></script><script src="/assets/js/jelly.js"></script>
 <script>
 J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
@@ -49,6 +49,6 @@ build();let lw=innerWidth;addEventListener('resize',()=>{if((innerWidth<800)!==(
 document.getElementById('ch').onclick=e=>{const b=e.target.closest('button');if(!b)return;document.querySelectorAll('#ch button').forEach(x=>x.classList.toggle('on',x===b));filter(b.dataset.c);cols.forEach(o=>o.s.v+=20)};
 (function f(){const v=J.vel();cols.forEach((o,i)=>{o.s.t=Math.max(-60,Math.min(60,v*2));const x=o.s.step();o.c.style.transform=`translateY(${(-x*.5).toFixed(1)}px) skewY(${(x*.03*(i%2?1:-1)).toFixed(2)}deg)`});requestAnimationFrame(f)})();
 const sh=document.getElementById('sh'),dim=document.getElementById('dim'),close=()=>{sh.classList.remove('open');dim.classList.remove('on')};
-document.getElementById('cols').onclick=e=>{const k=e.target.closest('.card');if(!k)return;const p=P[+k.dataset.i];document.getElementById('si').src=`/assets/img/p/${p[0]}.jpg`;document.getElementById('st').textContent=p[1];document.getElementById('dd').textContent=(p[4]||'')+' Not on sale yet. Tap below and we will tell you first.';document.getElementById('sp').textContent=KD.price(p[2]);document.getElementById('sc').textContent=p[3];document.getElementById('sw').textContent='I want one';sh.classList.add('open');dim.classList.add('on')};
-document.getElementById('sx').onclick=close;dim.onclick=close;document.getElementById('sw').onclick=e=>e.target.textContent='Noted. You will hear first.';
+document.getElementById('cols').onclick=e=>{const k=e.target.closest('.card');if(!k)return;const p=P[+k.dataset.i];document.getElementById('si').src=`/assets/img/p/${p[0]}.jpg`;document.getElementById('st').textContent=p[1];document.getElementById('dd').textContent=(p[4]||'')+' Not on sale yet.';document.getElementById('sp').textContent=KD.price(p[2]);document.getElementById('sc').textContent=p[3];sh.classList.add('open');dim.classList.add('on')};
+document.getElementById('sx').onclick=close;dim.onclick=close;
 </script></body></html>
