@@ -1,0 +1,98 @@
+{
+ "01-hello": {
+  "emoji": "👋",
+  "tags": "hello, hi, hey, wave, greeting, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "02-zoom": {
+  "emoji": "🏃",
+  "tags": "zoom, running, on my way, hurry, omw, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "03-boing": {
+  "emoji": "🤸",
+  "tags": "boing, jump, bounce, happy, yay, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "04-zzz": {
+  "emoji": "😴",
+  "tags": "zzz, sleepy, goodnight, tired, sleep, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "05-high-five": {
+  "emoji": "🙌",
+  "tags": "high five, team, yay, nice, celebrate, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "06-dance": {
+  "emoji": "💃",
+  "tags": "dance, party, happy dance, celebrate, vibes, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "07-lol": {
+  "emoji": "😂",
+  "tags": "lol, haha, laughing, funny, lmao, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "08-peekaboo": {
+  "emoji": "🙈",
+  "tags": "peekaboo, peek, hiding, shy, hi, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "09-oops": {
+  "emoji": "😅",
+  "tags": "oops, sorry, my bad, whoops, clumsy, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "10-ta-da": {
+  "emoji": "🎉",
+  "tags": "ta-da, tada, surprise, done, yay, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "11-spin": {
+  "emoji": "🌀",
+  "tags": "spin, dizzy, twirl, excited, whee, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "12-bye": {
+  "emoji": "👋",
+  "tags": "bye, goodbye, see you, later, wave, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "13-thank-you": {
+  "emoji": "🙏",
+  "tags": "thank you, thanks, grateful, ty, appreciate, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "14-love-you": {
+  "emoji": "❤️",
+  "tags": "love you, love, heart, ily, hug, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "15-ok": {
+  "emoji": "👌",
+  "tags": "ok, okay, sure, got it, fine, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "16-crying": {
+  "emoji": "😭",
+  "tags": "crying, sad, nooo, tears, upset, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "17-hug": {
+  "emoji": "🤗",
+  "tags": "hug, hugs, friends, love, besties, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "18-monday": {
+  "emoji": "🌧",
+  "tags": "monday, mood, rainy, work, ugh, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "19-birthday": {
+  "emoji": "🎂",
+  "tags": "happy birthday, birthday, bday, cake, party, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "20-you-got-this": {
+  "emoji": "💪",
+  "tags": "you got this, good luck, cheer, support, go, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "21-hmph": {
+  "emoji": "😤",
+  "tags": "hmph, grumpy, mad, annoyed, sulk, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "22-huh": {
+  "emoji": "❓",
+  "tags": "huh, what, confused, question, hmm, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "23-coffee": {
+  "emoji": "☕",
+  "tags": "coffee first, coffee, morning, tired, caffeine, kimoplay, hana, kiko, cute, kawaii, sticker"
+ },
+ "24-lucky": {
+  "emoji": "🧧",
+  "tags": "lucky you, lucky, new year, congrats, red envelope, kimoplay, hana, kiko, cute, kawaii, sticker"
+ }
+}
