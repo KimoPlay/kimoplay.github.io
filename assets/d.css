@@ -12,6 +12,7 @@ body{background:#ffd9df;color:var(--ink)}
 .dsheet a span{display:inline-block;transition:transform .4s cubic-bezier(.5,2.2,.4,1);transition-delay:calc(var(--i)*20ms)}
 .dsheet a:hover span{transform:translateY(-12px) scaleY(1.1)}
 .dsheet a.on{color:var(--sun)}
+.dsheet a.dsc{margin-bottom:.2em} /* optical: room for the p/g tail so gaps look even */
 .dclose{position:absolute;top:var(--s5);right:var(--s6);color:#ffd9df;font-weight:600}
 .dfoot{display:flex;justify-content:space-between;flex-wrap:wrap;gap:var(--s4);padding:var(--s7) var(--s6) var(--s8);font-size:14px;opacity:.7}
 .w{display:inline-block;transform-origin:50% 100%}
