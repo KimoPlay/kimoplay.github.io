@@ -110,13 +110,13 @@ function openForm(){close();const y=new Date().getFullYear(),picks=W.list().map(
  <label for="wy">Year you were born</label><select id="wy" required><option value="">Choose</option>${Array.from({length:90},(_,k)=>y-5-k).map(v=>`<option>${v}</option>`).join('')}</select>
  <label class="ck"><input type="checkbox" id="wc"><span>Yes, email me about these items and KimoPlay news. I can unsubscribe any time.</span></label>
  <button class="go" id="wg" disabled>Put me on the list</button><div class="msg" id="wm" role="status"></div>
- <p class="sm">Nothing to pay. This is not an order. We keep your picks and email on this device so you only type it once; tap "Not you?" to remove them. From KimoPlay Inc., [mailing address].</p></form>`;
+ <p class="sm">Nothing to pay. This is not an order. We keep your picks and email on this device so you only type it once; tap "Not you?" to remove them. From KimoPlay Inc., [mailing address]. <a href="/privacy.html">Privacy</a></p></form>`;
  const chk=()=>{$('wg').disabled=!($('we').value.includes('@')&&$('wy').value&&$('wc').checked)};['we','wy','wc'].forEach(i=>$(i).addEventListener('input',chk));$('wc').addEventListener('change',chk);
  $('wf').onsubmit=async e=>{e.preventDefault();const yr=+$('wy').value;
   if(y-yr<16){$('wf').innerHTML='<h2>Thanks for the love!</h2><p class="sm">You need to be 16 or older to join the list. Ask a grown-up to sign up for you.</p>';return} /* under 16: nothing kept */
   const em=$('we').value.trim();$('wg').disabled=true;$('wm').textContent='Sending...';
   const old=W.email();W.setEmail(em);
-  try{await W.send();$('fin').innerHTML=`<span class="kick">Almost there</span><h2>Check your inbox.</h2><p class="sm" style="font-size:17px;opacity:1">We sent a short email to ${esc(W.mask(em))}. Tap the button in it and you are on the list. Nothing to pay.</p><button class="go" id="wd">Back to the shop</button>`;$('wd').onclick=closeForm}
+  try{await W.send();$('fin').innerHTML=`<span class="kick">Almost there</span><h2>Check your email.</h2><p class="sm" style="font-size:17px;opacity:1">One tap and you are on the list. We sent it to ${esc(W.mask(em))}. Nothing to pay.</p><button class="go" id="wd">Back to the shop</button>`;$('wd').onclick=closeForm}
   catch(err){if(old)W.setEmail(old);else W.forget();$('wm').textContent='Could not reach our list. Your picks are saved, please try again.';$('wg').disabled=false}};
  fm.classList.add('open')}
 $('fx').onclick=closeForm;
