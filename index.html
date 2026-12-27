@@ -5,6 +5,23 @@
 <meta property="og:title" content="KimoPlay"><meta property="og:description" content="Small games. Big smiles."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
 <link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/d.css">
 <style>
+.hk{padding:var(--s9) var(--s6);max-width:1280px;margin:0 auto}
+.hk .h1{margin:var(--s5) 0 var(--s7)}
+.hk h3{font-weight:700;font-size:48px;line-height:1;letter-spacing:-.02em}
+.hk p.bio{font-weight:500;font-size:20px;line-height:1.35;margin-top:var(--s3);max-width:420px}
+.hk .tap{display:inline-flex;gap:var(--s2);align-items:center;margin-top:var(--s4)}
+.hk .tap i{width:8px;height:8px;border-radius:50%;background:var(--ink);animation:hb 1s cubic-bezier(.5,2,.4,1) infinite alternate}
+.hk .hkh{transition:opacity .4s}
+.pair{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6);margin-bottom:var(--s6)}
+.stage{border-radius:32px;overflow:hidden;position:relative}
+.stage svg{width:100%;height:auto;overflow:visible}
+.stage .hkh{position:absolute;left:var(--s5);top:var(--s5)}
+@media(max-width:800px){.hk{padding:var(--s8) var(--s4)}.pair{grid-template-columns:1fr;gap:var(--s4)}.hk h3{font-size:40px}.hk p.bio{font-size:18px}}
+.cards{display:grid;grid-template-columns:1fr 1fr;gap:var(--s6)}
+.card{border-radius:32px;padding:var(--s6);cursor:pointer;user-select:none;-webkit-user-select:none;touch-action:manipulation;transition:transform .5s cubic-bezier(.5,2,.4,1)}
+.card:active{transform:scale(.97)}
+.card svg{width:100%;height:auto;overflow:visible;margin:0 auto var(--s5);max-width:360px}
+@media(max-width:800px){.cards{grid-template-columns:1fr;gap:var(--s4)}.card{padding:var(--s5)}}
 .hero{height:100vh;height:100svh;min-height:560px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:var(--s8)}
 #bo{width:100%;height:78%;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
 #bo text{font-family:Fredoka;font-weight:700}
@@ -22,15 +39,19 @@
 @media(max-width:800px){.lines{grid-template-columns:1fr}.man{padding:var(--s8) var(--s4)}.hero{padding-bottom:var(--s8)}#bo{height:84%}}
 </style></head><body data-page="index">
 <section class="hero"><svg id="bo" aria-label="KimoPlay, with Hana and Kiko bouncing on the letters"></svg><div class="hint kick"><i></i>Poke a letter</div></section>
+<section class="hk" id="hk"><span class="kick">Meet the two</span><p class="h1 wob">Hana and <em>Kiko</em>.</p><div class="cards">
+<div class="card" style="background:var(--lilac)"><svg viewBox="-170 -420 340 440" data-l="0" aria-label="Hana"></svg><h3>Hana</h3><p class="bio">The flower. Loud, quick and always first to jump in. Blue shoes.</p><span class="tap kick"><i></i>Tap Hana</span></div>
+<div class="card" style="background:var(--sky)"><svg viewBox="-170 -420 340 440" data-l="1" aria-label="Kiko"></svg><h3>Kiko</h3><p class="bio">The lemon. Lucky, calm and somehow always lands on two feet. Orange shoes.</p><span class="tap kick"><i></i>Tap Kiko</span></div>
+</div></section>
 <section class="man"><span class="kick">Who we are</span><p class="h1 wob">A tiny studio with a <em>very</em> bouncy floor.</p>
 <div class="lines">
 <div class="line"><div class="stk" data-stk="0"></div><p class="wob">We make small things that make people grin.</p></div>
 <div class="line"><div class="stk" data-stk="2"></div><p class="wob">Hana is loud. Kiko is lucky. Both are always up for it.</p></div>
 <div class="line"><div class="stk" data-stk="9"></div><p class="wob">Toronto based, snack powered, nap approved.</p></div>
 </div></section>
-<script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/jelly.js"></script>
+<script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/jelly.js"></script><script src="/assets/js/hk.js"></script>
 <script>
-J.nav();KP.stickers();
+J.nav();KP.stickers();HK.A(document.getElementById('hk'));
 document.fonts.ready.then(()=>{J.wobble('.wob');
 const svg=document.getElementById('bo'),NS='http://www.w3.org/2000/svg',W='KimoPlay',F=300,COL=['#f34b21','#f34b21','#f34b21','#f34b21','#ffaf18','#ffaf18','#ffaf18','#ffaf18'];
 let L=[],C=[];
