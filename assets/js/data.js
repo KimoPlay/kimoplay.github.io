@@ -1,4 +1,4 @@
-/* Shared content for every direction. Swap photos in img/p, prices here. Prices are drafts. */
+/* live:true shows the App Store button for that game (turn on when it is in the store; City Rush id may change with the company account). Shared content for every direction. Swap photos in img/p, prices here. Prices are drafts. */
 window.KD={
  P:[
   ['01-kimoplay-hana-plush','KimoPlay Hana Plush',39.99,'Plush','Four soft petals and one big wave.'],
@@ -46,8 +46,8 @@ window.KD={
   ['23-cabin-companion','Cabin Companion',149.99,'Carry','Rolls along to every adventure.']
  ],
  G:[
-  {n:'Tidy On Call',id:'6847886916',slug:'tidy-on-call',s:'Sort & Organize',k:'tidy',c:'#ffe1c4',d:'Messy rooms, one tap at a time. Sort every item into the right box before the tray fills up.'},
-  {n:'City Rush',id:'6851384909',slug:'city-rush',s:'Traffic Escape & Color Sort',k:'cr',c:'#cfe6ff',d:'Clear the jam. Send each bus out in the right order and match every rider to their colour.'}
+  {n:'Tidy On Call',id:'6847886916',live:false,slug:'tidy-on-call',s:'Sort & Organize',k:'tidy',c:'#ffe1c4',d:'Messy rooms, one tap at a time. Sort every item into the right box before the tray fills up.'},
+  {n:'City Rush',id:'6851384909',live:false,slug:'city-rush',s:'Traffic Escape & Color Sort',k:'cr',c:'#cfe6ff',d:'Clear the jam. Send each bus out in the right order and match every rider to their colour.'}
  ],
  price:v=>v?'C$'+(v%1?v.toFixed(2):v):'Free'
 };
