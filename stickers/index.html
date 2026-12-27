@@ -1,0 +1,81 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Stickers · KimoPlay</title>
+<meta name="description" content="Animated Hana and Kiko stickers to send to your friends.">
+<link rel="icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="KimoPlay Stickers"><meta property="og:description" content="Hana and Kiko, ready to send."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/stickers/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
+<link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/d.css">
+<style>
+.top{padding:160px var(--s6) var(--s6);max-width:1280px;margin:0 auto}
+.lang{display:inline-flex;background:#fff;border-radius:40px;padding:var(--s1);margin-top:var(--s6)}
+.lang button{border-radius:40px;padding:var(--s2) var(--s5);font-weight:600;font-size:16px;transition:transform .45s cubic-bezier(.5,2.4,.4,1)}
+.lang button.on{background:var(--ink);color:#fff}
+.lang button:active{transform:scale(.9,1.1)}
+.wall{max-width:1280px;margin:0 auto;padding:var(--s6) var(--s6) var(--s8);display:grid;grid-template-columns:repeat(6,1fr);gap:var(--s4)}
+.row{display:contents}
+.st{position:relative;border-radius:40% 48% 44% 52%/50% 42% 56% 46%;aspect-ratio:1;display:flex;flex-direction:column;align-items:center;justify-content:center;cursor:pointer;will-change:transform;transition:border-radius .6s var(--ease)}
+.st:hover{border-radius:52% 40% 50% 44%/44% 54% 42% 52%}
+.st img{width:78%;aspect-ratio:1;transition:transform .5s cubic-bezier(.5,2.4,.4,1)}
+.st:hover img{transform:scale(1.12,.92)}
+.st i{position:absolute;top:var(--s2);right:var(--s2);font-style:normal;font-size:12px;font-weight:600;background:var(--ink);color:#fff;border-radius:40px;padding:var(--s1) var(--s2)}
+.pack{max-width:1280px;margin:0 auto var(--s9);padding:0 var(--s6)}
+.pk{background:var(--ink);color:#fff;border-radius:48px;padding:var(--s8) var(--s7);display:grid;grid-template-columns:1fr auto;gap:var(--s6);align-items:center;position:relative;overflow:hidden}
+.pk h2{font-weight:700;font-size:clamp(40px,5vw,72px);line-height:.95;letter-spacing:-.03em}
+.pk p{font-size:18px;line-height:1.5;margin-top:var(--s4);max-width:520px;opacity:.8}
+.pk .btns{display:flex;flex-direction:column;gap:var(--s3)}
+.pk a,.pk button.go{background:#fff;color:var(--ink);border-radius:40px;padding:var(--s4) var(--s6);font-weight:600;text-align:center;transition:transform .45s cubic-bezier(.5,2.4,.4,1)}
+.pk a:hover,.pk button.go:hover{transform:scale(1.06,.94)}
+.pk .pr{font-weight:700;font-size:32px;color:var(--lemon)}
+.pk .note{font-size:14px;opacity:.6;text-align:center}
+.fly{display:flex;gap:var(--s3);margin-top:var(--s6)}
+.fly img{width:72px;height:72px}
+.sheet{position:fixed;left:0;right:0;bottom:0;z-index:70;background:#fff;border-radius:40px 40px 0 0;padding:var(--s6);display:grid;grid-template-columns:280px 1fr;gap:var(--s6);align-items:center;transform:translateY(110%);transition:transform .7s cubic-bezier(.4,1.6,.4,1);box-shadow:0 -24px 64px rgba(25,25,50,.18)}
+.sheet.open{transform:none}
+.sheet .big{width:280px;height:280px;border-radius:40% 48% 44% 52%/50% 42% 56% 46%;display:flex;align-items:center;justify-content:center}
+.sheet .big img{width:240px;height:240px}
+.sheet h2{font-weight:700;font-size:clamp(32px,4vw,56px);line-height:1;letter-spacing:-.03em;margin:var(--s2) 0 var(--s4)}
+.sheet .dl{display:flex;flex-wrap:wrap;gap:var(--s2)}
+.sheet .dl a,.sheet .dl button{background:var(--ink);color:#fff;border-radius:40px;padding:var(--s3) var(--s5);font-weight:600;font-size:15px;transition:transform .45s cubic-bezier(.5,2.4,.4,1)}
+.sheet .dl a.lt{background:#f1eef4;color:var(--ink)}
+.sheet .dl a:active{transform:scale(.9,1.1)}
+.sheet p{font-size:15px;line-height:1.5;max-width:520px;margin-top:var(--s4);opacity:.7}
+.sheet .x{position:absolute;top:var(--s5);right:var(--s6);font-weight:600}
+.dim{position:fixed;inset:0;z-index:65;background:rgba(25,25,50,.3);opacity:0;pointer-events:none;transition:opacity .3s}
+.dim.on{opacity:1;pointer-events:auto}
+@media(max-width:800px){.top{padding:120px var(--s4) var(--s4)}.wall{grid-template-columns:repeat(3,1fr);padding:var(--s4) var(--s4) var(--s7);gap:var(--s2)}.pack{padding:0 var(--s4);margin-bottom:var(--s8)}.pk{grid-template-columns:1fr;padding:var(--s7) var(--s5);border-radius:32px}.fly img{width:48px;height:48px}.sheet{grid-template-columns:1fr;justify-items:center;text-align:center;padding:var(--s7) var(--s4) var(--s6)}.sheet .big{width:200px;height:200px}.sheet .big img{width:176px;height:176px}.sheet .dl{justify-content:center}}
+</style></head><body data-page="stickers">
+<header class="top"><span class="kick">Stickers</span><p class="h1 wob">Say it with a <em>bounce.</em></p></header>
+<div class="wall" id="wall"></div>
+<section class="pack" id="pack"></section>
+<div class="dim" id="dim"></div>
+<div class="sheet" id="sh"><button class="x" id="sx">Close</button><div class="big" id="sb"><img id="si" alt=""></div><div><span class="kick" id="sk"></span><h2 id="st"></h2><div class="dl" id="sd"></div><p id="sp"></p></div></div>
+<script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/jelly.js"></script>
+<script>
+J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
+/* English only. PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
+const PAID=true,FREE=6,PRICE='C$2.99';
+const F='01-hello 02-zoom 03-boing 04-zzz 05-high-five 06-dance 07-lol 08-peekaboo 09-oops 10-ta-da 11-spin 12-bye 13-thank-you 14-love-you 15-ok 16-crying 17-hug 18-monday 19-birthday 20-you-got-this 21-hmph 22-huh 23-coffee 24-lucky'.split(' ');
+const EN=['Hello','Zoom','Boing','Zzz','High five','Dance','LOL','Peekaboo','Oops','Ta-da','Spin','Bye','Thank you','Love you','OK','Crying','Hug','Monday','Birthday','You got this','Hmph','Huh?','Coffee first','Lucky you'];
+const ZH='你好呀 来啦来啦 好耶 晚安 击个掌 开心 哈哈哈 偷偷看 哎呀 搞定啦 转圈圈 拜拜 谢谢 爱你 好的 呜呜呜 抱抱 不想上班 生日快乐 加油 哼 嗯？ 先喝一口 恭喜发财'.split(' ');
+const BG=['#fff','var(--sky)','var(--mint)','var(--lilac)','var(--cream)','#fff'];
+let L='en',rows=[];
+const T=(en,zh)=>L==='zh'?zh:en,src=(i,k)=>`/assets/stk/${L}/${k}/${F[i]}.${k==='png'?'png':k}`;
+function wall(){const n=innerWidth<800?3:6,w=document.getElementById('wall');let h='';
+ F.forEach((f,i)=>{const lock=PAID&&i>=FREE;h+=`<div class="st" data-i="${i}" style="background:${BG[(i+Math.floor(i/n))%BG.length]}">${lock?`<i>${T('Pack','套装')}</i>`:''}<img src="${src(i,'gif')}" alt="${T(EN[i],ZH[i])}" loading="lazy"></div>`});
+ w.innerHTML=h;rows=[];[...w.children].forEach((el,i)=>{const r=Math.floor(i/n);(rows[r]=rows[r]||{els:[],s:J.spring(.05+(r%3)*.015,.85)}).els.push(el)})}
+function pack(){const p=document.getElementById('pack'),fly=[0,4,13,16,19,23].map(i=>`<img src="${src(i,'gif')}" alt="" loading="lazy">`).join('');
+ const zip=`/assets/stk/KimoPlay-Stickers-${L==='zh'?'ZH':'EN'}.zip`;
+ p.innerHTML=PAID?`<div class="pk"><div><span class="kick">${T('The Bounce Pack','弹跳套装')}</span><h2>${T('All 24, every mood.','24 款，全部心情。')}</h2><p>${T('The first six are free above. The full pack adds 18 more, in GIF, PNG, WhatsApp and Telegram formats.','上面前 6 款免费。完整套装再多 18 款，有 GIF、PNG、WhatsApp 和 Telegram 格式。')}</p><div class="fly">${fly}</div></div><div class="btns"><span class="pr">${PRICE}</span><span class="note">${T('Not on sale yet.','还没开卖。')}</span></div></div>`
+ :`<div class="pk"><div><span class="kick">${T('The whole pack','整套')}</span><h2>${T('All 24. Free.','24 款，免费。')}</h2><p>${T('One download with every sticker as GIF and PNG, plus ready files for WhatsApp and Telegram.','一次下载全部表情，GIF 和 PNG 都有。')}</p><div class="fly">${fly}</div></div><div class="btns"><a href="${zip}" download>${T('Download all 24','下载全部 24 款')}</a><span class="note">${L==='zh'?'3.6 MB':'11.6 MB'} · zip</span></div></div>`;}
+function all(){wall();pack();document.documentElement.lang=L==='zh'?'zh-Hans':'en'}
+all();let lw=innerWidth;addEventListener('resize',()=>{if((innerWidth<800)!==(lw<800))wall();lw=innerWidth});
+(function f(){const v=J.vel();rows.forEach((o,r)=>{o.s.t=Math.max(-40,Math.min(40,v*1.5));const x=o.s.step();o.els.forEach((el,k)=>el.style.transform=`translateY(${(-x*.4*(1+(k%2)*.3)).toFixed(1)}px) rotate(${(x*.04*(r%2?1:-1)).toFixed(2)}deg)`)});requestAnimationFrame(f)})();
+const sh=document.getElementById('sh'),dim=document.getElementById('dim'),close=()=>{sh.classList.remove('open');dim.classList.remove('on')};
+document.getElementById('wall').onclick=e=>{const k=e.target.closest('.st');if(!k)return;const i=+k.dataset.i,lock=PAID&&i>=FREE;
+ document.getElementById('si').src=src(i,'gif');document.getElementById('sb').style.background=k.style.background;
+ document.getElementById('st').textContent=T(EN[i],ZH[i]);document.getElementById('sk').textContent=lock?T('In the Bounce Pack','弹跳套装里的表情'):T('Free sticker','免费表情');
+ const d=[['gif','GIF','Save GIF','保存 GIF'],['png','PNG','PNG still','静态 PNG']];if(L==='en')d.push(['webp','webp','WhatsApp','WhatsApp'],['webm','webm','Telegram','Telegram']);
+ document.getElementById('sd').innerHTML=lock?`<button onclick="document.getElementById('pack').scrollIntoView({behavior:'smooth'});">${T('See the pack','看看套装')}</button>`:d.map((x,j)=>`<a class="${j?'lt':''}" href="${src(i,x[0])}" download="KimoPlay-${F[i]}.${x[1]}">${T(x[2],x[3])}</a>`).join('');
+ document.getElementById('sp').textContent=lock?'':T('On iPhone, tap Save GIF, then share it or add it to Photos. In chats, paste it like any picture.','在手机上点「保存 GIF」，再分享或存到相册。聊天时像发图片一样发出去就行。');
+ sh.classList.add('open');dim.classList.add('on')};
+document.getElementById('sx').onclick=close;dim.onclick=close;
+</script></body></html>
