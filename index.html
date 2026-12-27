@@ -1,92 +1,70 @@
-<!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>KimoPlay — Cozy casual games</title>
-<meta name="description" content="KimoPlay is an independent studio making cozy casual games. Our first game is Tidy On Call: Sort & Organize.">
-<meta property="og:title" content="KimoPlay — Cozy casual games">
-<meta property="og:description" content="An independent studio making cozy casual games. Our first game: Tidy On Call: Sort & Organize.">
-<meta property="og:image" content="/img/og.jpg">
-<meta property="og:type" content="website">
-<link rel="icon" href="/favicon.ico">
-<link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600;700&family=Nunito:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/home.css">
-</head>
-<body>
-<header class="bar">
-  <div class="in">
-    <a href="/" class="brand"><img src="/img/kimoplay-logo.png" alt="KimoPlay" width="176" height="60"></a>
-    <nav>
-      <a href="#games">Games</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
-  </div>
-</header>
-
-<section class="hero">
-  <div class="in">
-    <div class="copy">
-      <p class="kick">Independent game studio</p>
-      <h1>Cozy little games<br>for busy days.</h1>
-      <p class="lead">KimoPlay makes relaxing, satisfying casual games you can pick up for a minute and come back to every day.</p>
-      <a class="btn" href="#games">See our games</a>
-    </div>
-    <img class="kimo" src="/img/kimo.png" alt="Kimo, the KimoPlay mascot" width="420" height="420">
-  </div>
-</section>
-
-<section id="games" class="sec">
-  <div class="in">
-    <h2>Our games</h2>
-    <article class="game">
-      <img class="cover" src="/img/tidy-cover.jpg" alt="Tidy On Call: Sort &amp; Organize" width="1400" height="788">
-      <div class="body">
-        <div class="title">
-          <img class="ic" src="/tidy-on-call/icon.png" alt="" width="64" height="64">
-          <div>
-            <h3>Tidy On Call: Sort &amp; Organize</h3>
-            <p class="tag">Coming soon to iPhone, iPad and Android</p>
-          </div>
-        </div>
-        <p>Take cleaning jobs in cozy, messy rooms. Tap items, sort them into the right bins and keep your tray from filling up. Every job is a new room, a new client and a new mess to clear.</p>
-        <div class="shots">
-          <img src="/img/tidy-shot-1.jpg" alt="Tidy On Call screenshot" loading="lazy" width="440" height="956">
-          <img src="/img/tidy-shot-2.jpg" alt="Tidy On Call screenshot" loading="lazy" width="440" height="956">
-          <img src="/img/tidy-shot-3.jpg" alt="Tidy On Call screenshot" loading="lazy" width="440" height="956">
-        </div>
-        <p class="links"><a href="/tidy-on-call/support">Support</a> · <a href="/tidy-on-call/privacy">Privacy Policy</a> · <a href="/tidy-on-call/terms">Terms of Use</a></p>
-      </div>
-    </article>
-  </div>
-</section>
-
-<section id="about" class="sec alt">
-  <div class="in narrow">
-    <h2>About KimoPlay</h2>
-    <p>KimoPlay is a small, independent game studio based in Ontario, Canada. We make warm, easy-to-learn casual games with hand-crafted art, gentle sounds and puzzles that feel good to finish.</p>
-    <p>Our mascot is Kimo, a fluffy purple monster who is always up to something.</p>
-  </div>
-</section>
-
-<section id="contact" class="sec">
-  <div class="in narrow">
-    <h2>Contact</h2>
-    <p>Questions, feedback, press or business inquiries:</p>
-    <p class="mail"><a href="mailto:kimoplaygames26@gmail.com">kimoplaygames26@gmail.com</a></p>
-  </div>
-</section>
-
-<footer class="foot">
-  <div class="in">
-    <span>© 2026 KimoPlay. All rights reserved.</span>
-    <span><a href="/tidy-on-call/privacy">Privacy</a> · <a href="/tidy-on-call/terms">Terms</a> · <a href="/tidy-on-call/support">Support</a></span>
-  </div>
-</footer>
-</body>
-</html>
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>KimoPlay · Small games. Big smiles.</title>
+<meta name="description" content="KimoPlay is a tiny studio in Toronto making small games for big smiles, starring Hana and Kiko.">
+<link rel="icon" href="/favicon.ico"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:title" content="KimoPlay"><meta property="og:description" content="Small games. Big smiles."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
+<link rel="stylesheet" href="/assets/base.css"><link rel="stylesheet" href="/assets/d.css">
+<style>
+.hero{height:100vh;height:100svh;min-height:560px;position:relative;display:flex;flex-direction:column;justify-content:flex-end;padding-bottom:var(--s8)}
+#bo{width:100%;height:78%;touch-action:pan-y;cursor:pointer;user-select:none;-webkit-user-select:none}
+#bo text{font-family:Fredoka;font-weight:700}
+.hint{position:absolute;left:50%;bottom:var(--s5);transform:translateX(-50%);display:flex;gap:var(--s3);align-items:center}
+.hint i{width:8px;height:8px;border-radius:50%;background:var(--red);animation:hb 1s cubic-bezier(.5,2,.4,1) infinite alternate}
+@keyframes hb{to{transform:translateY(-8px)}}
+.man{padding:var(--s9) var(--s6);max-width:1280px;margin:0 auto}
+.man .h1{margin:var(--s5) 0 var(--s8)}
+.lines{display:grid;grid-template-columns:repeat(3,1fr);gap:var(--s6)}
+.line{background:#fff;border-radius:32px;padding:var(--s6);min-height:260px;display:flex;flex-direction:column;justify-content:space-between;transition:transform .5s cubic-bezier(.5,2,.4,1)}
+.line:hover{transform:scale(1.04) rotate(-1deg)}
+.line p{font-weight:600;font-size:28px;line-height:1.15;letter-spacing:-.01em}
+.line .stk{width:96px;height:96px;border-radius:50%}
+.line .stk svg{width:100%;height:100%}
+@media(max-width:800px){.lines{grid-template-columns:1fr}.man{padding:var(--s8) var(--s4)}.hero{padding-bottom:var(--s8)}#bo{height:84%}}
+</style></head><body data-page="index">
+<section class="hero"><svg id="bo" aria-label="KimoPlay, with Hana and Kiko bouncing on the letters"></svg><div class="hint kick"><i></i>Poke a letter</div></section>
+<section class="man"><span class="kick">Who we are</span><p class="h1 wob">A tiny studio with a <em>very</em> bouncy floor.</p>
+<div class="lines">
+<div class="line"><div class="stk" data-stk="0"></div><p class="wob">We make small things that make people grin.</p></div>
+<div class="line"><div class="stk" data-stk="2"></div><p class="wob">Hana is loud. Kiko is lucky. Both are always up for it.</p></div>
+<div class="line"><div class="stk" data-stk="9"></div><p class="wob">Toronto based, snack powered, nap approved.</p></div>
+</div></section>
+<script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/jelly.js"></script>
+<script>
+J.nav();KP.stickers();
+document.fonts.ready.then(()=>{J.wobble('.wob');
+const svg=document.getElementById('bo'),NS='http://www.w3.org/2000/svg',W='KimoPlay',F=300,COL=['#f34b21','#f34b21','#f34b21','#f34b21','#ffaf18','#ffaf18','#ffaf18','#ffaf18'];
+let L=[],C=[];
+function layout(){
+ const narrow=innerWidth<800;svg.innerHTML='';
+ const t=document.createElementNS(NS,'text');t.setAttribute('font-size',F);svg.appendChild(t);
+ const wd=[...W].map(c=>{t.textContent=c;return t.getComputedTextLength()-8});
+ const tops=[...W].map(c=>-F*('Kl'.includes(c)?(c==='l'?.735:.70):.5));t.remove();
+ const rows=narrow?[[0,1,2,3],[4,5,6,7]]:[[0,1,2,3,4,5,6,7]];
+ const old=L;L=[];let maxW=0;rows.forEach(r=>{maxW=Math.max(maxW,r.reduce((a,i)=>a+wd[i],0))});
+ rows.forEach((r,ri)=>{let x=-r.reduce((a,i)=>a+wd[i],0)/2;const by=ri*F*(narrow?1.62:.92);r.forEach(i=>{L[i]={i,x:x+wd[i]/2,by,w:wd[i],top:tops[i],y:old[i]?old[i].y:0,v:0,sq:1,sv:0,press:0};x+=wd[i]})});
+ const gap=narrow?1.62:.92,H=(rows.length-1)*F*gap+F*1.05+300,top=-F*.75-300,m=narrow?130:40;svg.setAttribute('viewBox',`${-maxW/2-m} ${top} ${maxW+m*2} ${H}`);
+ L.forEach(l=>{const g=document.createElementNS(NS,'g');g.innerHTML=`<text text-anchor="middle" font-size="${F}" fill="${COL[l.i]}">${W[l.i]}</text>`;g.dataset.i=l.i;svg.appendChild(g);l.g=g});
+ const cg=document.createElementNS(NS,'g');svg.appendChild(cg);
+ C=[{l:0,on:0,y:0,v:0,air:0,ph:0},{l:1,on:5,y:0,v:0,air:0,ph:1.2}];C.g=cg;
+}
+layout();addEventListener('resize',()=>{clearTimeout(window._r);window._r=setTimeout(layout,150)});
+let hov=-1;
+svg.addEventListener('pointermove',e=>{const g=e.target.closest('g[data-i]');hov=g?+g.dataset.i:-1});
+svg.addEventListener('pointerleave',()=>hov=-1);
+svg.addEventListener('pointerdown',e=>{const g=e.target.closest('g[data-i]');if(g){const l=L[+g.dataset.i];l.v=-34;l.sv=.12}});
+let lv=0;
+(function f(ts){const t=ts/1000,v=J.vel(),kick=Math.abs(v)>6&&Math.abs(lv)<=6;lv=v;
+ L.forEach((l,i)=>{const press=hov===i?34:0;
+  if(kick)l.v-=Math.min(30,Math.abs(v)*1.2)*(0.6+0.4*Math.sin(i));
+  const prev=l.y;l.v=(l.v+(press-l.y)*.14)*.82;l.y+=l.v;
+  const target=1-Math.max(0,l.y)/200+Math.max(0,-l.v)*.006;l.sv=(l.sv+(target-l.sq)*.2)*.75;l.sq+=l.sv;
+  l.g.setAttribute('transform',`translate(${l.x} ${l.by+Math.min(l.y,40)*.5+Math.min(0,l.y)}) scale(${(2-l.sq).toFixed(3)} ${l.sq.toFixed(3)})`)});
+ let out='';
+ C.forEach(c=>{const l=L[c.on],surf=l.by+l.top*l.sq+Math.min(l.y,40)*.5+Math.min(0,l.y);
+  if(!c.air){c.y=surf;if(l.v<-14){c.air=1;c.v=l.v*1.5}}
+  else{c.v+=1.6;c.y+=c.v;if(c.v>0&&c.y>=surf){c.y=surf;c.air=0;c.v=0;l.v+=6}}
+  const sc=innerWidth<800?1.5:1.3;
+  out+=KP.ch(svg,{l:c.l,x:l.x,y:c.y,s:sc,pose:c.air?2:0,mood:c.air?1:0,ph:c.ph,still:c.air},t)});
+ C.g.innerHTML=out;requestAnimationFrame(f)})(0);
+});
+</script></body></html>
