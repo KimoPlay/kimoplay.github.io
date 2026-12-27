@@ -51,8 +51,8 @@
 <script src="/assets/js/brand.js"></script><script src="/assets/js/live.js"></script><script src="/assets/js/jelly.js"></script>
 <script>
 J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
-/* English only. PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
-const PAID=true,FREE=6,PRICE='C$2.99';
+/* English only. All 24 free (CC 12-27 07:42Z). PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
+const PAID=false,FREE=6,PRICE='C$2.99';
 const F='01-hello 02-zoom 03-boing 04-zzz 05-high-five 06-dance 07-lol 08-peekaboo 09-oops 10-ta-da 11-spin 12-bye 13-thank-you 14-love-you 15-ok 16-crying 17-hug 18-monday 19-birthday 20-you-got-this 21-hmph 22-huh 23-coffee 24-lucky'.split(' ');
 const EN=['Hello','Zoom','Boing','Zzz','High five','Dance','LOL','Peekaboo','Oops','Ta-da','Spin','Bye','Thank you','Love you','OK','Crying','Hug','Monday','Birthday','You got this','Hmph','Huh?','Coffee first','Lucky you'];
 const ZH='你好呀 来啦来啦 好耶 晚安 击个掌 开心 哈哈哈 偷偷看 哎呀 搞定啦 转圈圈 拜拜 谢谢 爱你 好的 呜呜呜 抱抱 不想上班 生日快乐 加油 哼 嗯？ 先喝一口 恭喜发财'.split(' ');
@@ -63,7 +63,7 @@ function wall(){const n=innerWidth<800?3:6,w=document.getElementById('wall');let
  F.forEach((f,i)=>{const lock=PAID&&i>=FREE;h+=`<div class="st" data-i="${i}" style="background:${BG[(i+Math.floor(i/n))%BG.length]}">${lock?`<i>${T('Pack','套装')}</i>`:''}<img src="${src(i,'gif')}" alt="${T(EN[i],ZH[i])}" loading="lazy"></div>`});
  w.innerHTML=h;rows=[];[...w.children].forEach((el,i)=>{const r=Math.floor(i/n);(rows[r]=rows[r]||{els:[],s:J.spring(.05+(r%3)*.015,.85)}).els.push(el)})}
 function pack(){const p=document.getElementById('pack'),fly=[0,4,13,16,19,23].map(i=>`<img src="${src(i,'gif')}" alt="" loading="lazy">`).join('');
- const zip=`/assets/stk/KimoPlay-Stickers-${L==='zh'?'ZH':'EN'}.zip`;
+ const zip='/assets/stk/KimoPlay-Stickers-EN.zip';
  p.innerHTML=PAID?`<div class="pk"><div><span class="kick">${T('The Bounce Pack','弹跳套装')}</span><h2>${T('All 24, every mood.','24 款，全部心情。')}</h2><p>${T('The first six are free above. The full pack adds 18 more, in GIF, PNG, WhatsApp and Telegram formats.','上面前 6 款免费。完整套装再多 18 款，有 GIF、PNG、WhatsApp 和 Telegram 格式。')}</p><div class="fly">${fly}</div></div><div class="btns"><span class="pr">${PRICE}</span><span class="note">${T('Not on sale yet.','还没开卖。')}</span></div></div>`
  :`<div class="pk"><div><span class="kick">${T('The whole pack','整套')}</span><h2>${T('All 24. Free.','24 款，免费。')}</h2><p>${T('One download with every sticker as GIF and PNG, plus ready files for WhatsApp and Telegram.','一次下载全部表情，GIF 和 PNG 都有。')}</p><div class="fly">${fly}</div></div><div class="btns"><a href="${zip}" download>${T('Download all 24','下载全部 24 款')}</a><span class="note">${L==='zh'?'3.6 MB':'11.6 MB'} · zip</span></div></div>`;}
 function all(){wall();pack();document.documentElement.lang=L==='zh'?'zh-Hans':'en'}
