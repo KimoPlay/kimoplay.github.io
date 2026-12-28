@@ -13,7 +13,7 @@ window.gameTabs=on=>`<nav class="tabs" aria-label="Games">${[['app','KimoPlay ap
    Over a game the one on duty smiles; a click makes it jump onto the spot, then the game opens. Mouse only, never on touch. */
 const fine=matchMedia('(hover:hover) and (pointer:fine)').matches,still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 const KC=window.KC={tap:(x,y,cb)=>cb()};
-if(!fine||still||!window.KB)return;
+if(!fine||!window.KB)return;
 document.documentElement.classList.add('kcur');
 const NS='http://www.w3.org/2000/svg',svg=document.createElementNS(NS,'svg');svg.setAttribute('class','kcursor');svg.setAttribute('aria-hidden','true');
 document.addEventListener('DOMContentLoaded',()=>document.body.appendChild(svg));if(document.body)document.body.appendChild(svg);
