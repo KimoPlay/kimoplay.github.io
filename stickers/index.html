@@ -3,7 +3,7 @@
 <meta name="description" content="Animated Hana and Kiko stickers to send to your friends.">
 <link rel="icon" href="/favicon.ico?v=2"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta property="og:title" content="KimoPlay Stickers"><meta property="og:description" content="Hana and Kiko, ready to send."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/stickers/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
-<link rel="stylesheet" href="/assets/base.css?v=202612282333"><link rel="stylesheet" href="/assets/d.css?v=202612282333">
+<link rel="stylesheet" href="/assets/base.css?v=202612282335"><link rel="stylesheet" href="/assets/d.css?v=202612282335">
 <style>
 .top{padding:160px var(--s6) var(--s6);max-width:1280px;margin:0 auto}
 .lang{display:inline-flex;background:#fff;border-radius:40px;padding:var(--s1);margin-top:var(--s6)}
@@ -48,11 +48,11 @@
 <section class="pack" id="pack"></section>
 <div class="dim" id="dim"></div>
 <div class="sheet" id="sh"><button class="x" id="sx">Close</button><div class="big" id="sb"><img id="si" alt=""></div><div><span class="kick" id="sk"></span><h2 id="st"></h2><div class="dl" id="sd"></div><p id="sp"></p></div></div>
-<script src="/assets/js/brand.js?v=202612282333"></script><script src="/assets/js/live.js?v=202612282333"></script><script src="/assets/js/jelly.js?v=202612282333"></script>
+<script src="/assets/js/brand.js?v=202612282335"></script><script src="/assets/js/live.js?v=202612282335"></script><script src="/assets/js/jelly.js?v=202612282335"></script>
 <script>
 J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
-/* English only. All 24 first stickers free (CC 12-27 07:42Z). NEWDL=false: the 26 new ones (25-50) are shown, their downloads wait for CC's answer. PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
-const PAID=false,FREE=6,PRICE='C$2.99',NEWDL=false,OLD=24;
+/* English only. All 24 first stickers free (CC 12-27 07:42Z). All 50 free (CC 12-28 22:58Z: the 26 new ones too). PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
+const PAID=false,FREE=6,PRICE='C$2.99',NEWDL=true,OLD=24;
 const F='01-hello 02-zoom 03-boing 04-zzz 05-high-five 06-dance 07-lol 08-peekaboo 09-oops 10-ta-da 11-spin 12-bye 13-thank-you 14-love-you 15-ok 16-crying 17-hug 18-monday 19-birthday 20-you-got-this 21-hmph 22-huh 23-coffee 24-lucky 25-bravo 26-so-true 27-nope 28-yes 29-omg 30-suuure 31-eww 32-awww 33-oh-no 34-go-on 35-sigh 36-no-idea 37-good-luck 38-pretty-please 39-happy-friday 40-good-morning 41-good-night 42-congrats 43-sorry 44-miss-you 45-on-it 46-busy 47-payday 48-yum 49-welcome 50-mwah'.split(' ');
 const EN=['Hello','Zoom','Boing','Zzz','High five','Dance','LOL','Peekaboo','Oops','Ta-da','Spin','Bye','Thank you','Love you','OK','Crying','Hug','Monday','Birthday','You got this','Hmph','Huh?','Coffee first','Lucky you',"Bravo!","So true","Nope","Yes!","OMG!","Suuure","Eww","Awww","Oh no","Go on","Sigh","No idea","Good luck!","Pretty please","Happy Friday!","Good morning","Good night","Congrats!","Sorry","Miss you","On it!","Busy busy","Payday!","Yum!","Welcome!","Mwah!"];
 const ZH='你好呀 来啦来啦 好耶 晚安 击个掌 开心 哈哈哈 偷偷看 哎呀 搞定啦 转圈圈 拜拜 谢谢 爱你 好的 呜呜呜 抱抱 不想上班 生日快乐 加油 哼 嗯？ 先喝一口 恭喜发财'.split(' ').concat(["Bravo!", "So true", "Nope", "Yes!", "OMG!", "Suuure", "Eww", "Awww", "Oh no", "Go on", "Sigh", "No idea", "Good luck!", "Pretty please", "Happy Friday!", "Good morning", "Good night", "Congrats!", "Sorry", "Miss you", "On it!", "Busy busy", "Payday!", "Yum!", "Welcome!", "Mwah!"]);
@@ -65,7 +65,7 @@ function wall(){const n=innerWidth<800?3:6,w=document.getElementById('wall');let
 function pack(){const p=document.getElementById('pack'),fly=[0,4,13,16,19,23].map(i=>`<img src="${src(i,'gif')}" alt="" loading="lazy">`).join('');
  const zip='/assets/stk/KimoPlay-Stickers-EN.zip';
  p.innerHTML=PAID?`<div class="pk"><div><span class="kick">${T('The Bounce Pack','弹跳套装')}</span><h2>${T('All 24, every mood.','24 款，全部心情。')}</h2><p>${T('The first six are free above. The full pack adds 18 more, in GIF, PNG, WhatsApp and Telegram formats.','上面前 6 款免费。完整套装再多 18 款，有 GIF、PNG、WhatsApp 和 Telegram 格式。')}</p><div class="fly">${fly}</div></div><div class="btns"><span class="pr">${PRICE}</span><span class="note">${T('Not on sale yet.','还没开卖。')}</span></div></div>`
- :`<div class="pk"><div><span class="kick">${T('The whole pack','整套')}</span><h2>${T('Every sticker. Free.','全部免费。')}</h2><p>${T('One download with every sticker as GIF and PNG, plus ready files for WhatsApp and Telegram.','一次下载全部表情，GIF 和 PNG 都有。')}</p><div class="fly">${fly}</div></div><div class="btns"><a href="${zip}" download>${T('Download the pack','下载整套')}</a><span class="note">${L==='zh'?'3.6 MB':'11.6 MB'} · zip</span></div></div>`;}
+ :`<div class="pk"><div><span class="kick">${T('The whole pack','整套')}</span><h2>${T('Every sticker. Free.','全部免费。')}</h2><p>${T('One download with every sticker as GIF and PNG, plus ready files for WhatsApp and Telegram.','一次下载全部表情，GIF 和 PNG 都有。')}</p><div class="fly">${fly}</div></div><div class="btns"><a href="${zip}" download>${T('Download the pack','下载整套')}</a><span class="note">${L==='zh'?'3.6 MB':'24 MB'} · zip</span></div></div>`;}
 function all(){wall();pack();document.documentElement.lang=L==='zh'?'zh-Hans':'en'}
 all();let lw=innerWidth;addEventListener('resize',()=>{if((innerWidth<800)!==(lw<800))wall();lw=innerWidth});
 (function f(){const v=J.vel();rows.forEach((o,r)=>{o.s.t=Math.max(-40,Math.min(40,v*1.5));const x=o.s.step();o.els.forEach((el,k)=>el.style.transform=`translateY(${(-x*.4*(1+(k%2)*.3)).toFixed(1)}px) rotate(${(x*.04*(r%2?1:-1)).toFixed(2)}deg)`)});requestAnimationFrame(f)})();
@@ -78,4 +78,4 @@ document.getElementById('wall').onclick=e=>{const k=e.target.closest('.st');if(!
  document.getElementById('sp').textContent=lock||wait?'':T('On iPhone, tap Save GIF, then share it or add it to Photos. In chats, paste it like any picture.','在手机上点「保存 GIF」，再分享或存到相册。聊天时像发图片一样发出去就行。');
  sh.classList.add('open');dim.classList.add('on')};
 document.getElementById('sx').onclick=close;dim.onclick=close;
-</script><script src="/assets/js/cursor.js?v=202612282333"></script></body></html>
+</script><script src="/assets/js/cursor.js?v=202612282335"></script></body></html>
