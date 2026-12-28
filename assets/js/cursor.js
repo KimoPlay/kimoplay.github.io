@@ -1,7 +1,7 @@
 /* A cute pointer for every page: a little jelly bean with eyes. It stretches as it moves, looks where it goes,
    grows and smiles over anything you can click, and squishes with a pop of stars on a click. Mouse only, never on touch. */
 (function(){
-if(!matchMedia('(hover:hover) and (pointer:fine)').matches||matchMedia('(prefers-reduced-motion: reduce)').matches)return;
+if(!matchMedia('(hover:hover) and (pointer:fine)').matches)return;
 document.documentElement.classList.add('kcur');
 const st=document.createElement('style');st.textContent='.kcur,.kcur *{cursor:none!important}.kbean{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:90}';document.head.appendChild(st);
 const svg=document.createElementNS('http://www.w3.org/2000/svg','svg');svg.setAttribute('class','kbean');svg.setAttribute('aria-hidden','true');document.body.appendChild(svg);
