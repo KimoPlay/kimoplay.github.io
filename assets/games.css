@@ -1,0 +1,14 @@
+/* shared by /games/ and /games/big/ */
+.kcur,.kcur *{cursor:none!important}
+.kcursor{position:fixed;inset:0;width:100vw;height:100vh;pointer-events:none;z-index:90;overflow:visible}
+.tabs{display:inline-flex;gap:var(--s1);background:#fff;border-radius:999px;padding:var(--s1)}
+.tabs a{border-radius:999px;padding:var(--s3) var(--s5);font-weight:600;font-size:16px;transition:transform .45s cubic-bezier(.5,2.4,.4,1)}
+.tabs a:hover{transform:scale(1.06,.94)}
+.tabs a.on{background:var(--ink);color:#fff}
+.stores{display:flex;flex-wrap:wrap;gap:var(--s3)}
+.store{display:inline-flex;align-items:center;gap:var(--s3);background:var(--ink);color:#fff;border-radius:16px;padding:var(--s2) var(--s5) var(--s2) var(--s4);font-weight:600;font-size:18px;line-height:1.05;transition:transform .45s cubic-bezier(.5,2.4,.4,1);cursor:pointer}
+.store:hover{transform:scale(1.06,.94)}
+.store svg{width:24px;height:24px;fill:#fff;flex:none}
+.store small{display:block;font-size:11px;font-weight:500;opacity:.8}
+.top{padding:120px var(--s6) var(--s5);max-width:1280px;margin:0 auto}
+@media(max-width:800px){.top{padding:96px var(--s4) var(--s4)}.tabs a{padding:var(--s2) var(--s4);font-size:15px}.store{font-size:15px;padding:var(--s2) var(--s3);gap:var(--s2);border-radius:12px}.store svg{width:18px;height:18px}.store small{font-size:10px}}
