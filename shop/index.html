@@ -3,7 +3,7 @@
 <meta name="description" content="KimoPlay is a tiny studio in Toronto making small games for big smiles, starring Hana and Kiko.">
 <link rel="icon" href="/favicon.ico?v=2"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png?v=2"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <meta property="og:title" content="KimoPlay"><meta property="og:description" content="Small games. Big smiles."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
-<link rel="stylesheet" href="/assets/base.css?v=202612282245"><link rel="stylesheet" href="/assets/d.css?v=202612282245">
+<link rel="stylesheet" href="/assets/base.css?v=202612282247"><link rel="stylesheet" href="/assets/d.css?v=202612282247">
 <style>
 .top{padding:160px var(--s6) var(--s6);max-width:1280px;margin:0 auto}
 .chips{display:flex;gap:var(--s2);flex-wrap:wrap;margin-top:var(--s6)}
@@ -68,7 +68,7 @@
 <div class="bar" id="bar"></div>
 <div class="toast" id="toast"></div>
 <div class="form" id="fm"><button class="x" id="fx">Close</button><div class="in" id="fin"></div></div>
-<script src="/assets/js/brand.js?v=202612282245"></script><script src="/assets/js/live.js?v=202612282245"></script><script src="/assets/js/data.js?v=202612282245"></script><script src="/assets/js/jelly.js?v=202612282245"></script><script src="/assets/js/wish.js?v=202612282245"></script>
+<script src="/assets/js/brand.js?v=202612282247"></script><script src="/assets/js/live.js?v=202612282247"></script><script src="/assets/js/data.js?v=202612282247"></script><script src="/assets/js/jelly.js?v=202612282247"></script><script src="/assets/js/wish.js?v=202612282247"></script>
 <script>
 J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
 const P=KD.P,cats=['All',...new Set(P.map(p=>p[3]))];
@@ -121,4 +121,4 @@ function openForm(){close();const y=new Date().getFullYear(),picks=W.list().map(
   catch(err){if(old)W.setEmail(old);else W.forget();$('wm').textContent='Could not reach our list. Your picks are saved, please try again.';$('wg').disabled=false}};
  fm.classList.add('open')}
 $('fx').onclick=closeForm;
-</script></body></html>
+</script><script src="/assets/js/cursor.js?v=202612282247"></script></body></html>
