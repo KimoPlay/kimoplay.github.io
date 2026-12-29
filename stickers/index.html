@@ -3,7 +3,7 @@
 <meta name="description" content="Animated Hana and Kiko stickers to send to your friends.">
 <link rel="icon" href="/favicon.ico" sizes="48x48"><link rel="icon" type="image/png" sizes="192x192" href="/icon-192.png"><link rel="icon" type="image/png" sizes="32x32" href="/icon-32.png"><link rel="apple-touch-icon" href="/apple-touch-icon.png"><link rel="manifest" href="/site.webmanifest">
 <meta property="og:title" content="KimoPlay Stickers"><meta property="og:description" content="Hana and Kiko, ready to send."><meta property="og:image" content="https://kimoplay.com/img/og.jpg"><meta property="og:url" content="https://kimoplay.com/stickers/"><meta name="twitter:card" content="summary_large_image"><meta name="theme-color" content="#ffd9df">
-<link rel="stylesheet" href="/assets/base.css?v=202612290410"><link rel="stylesheet" href="/assets/d.css?v=202612290410">
+<link rel="stylesheet" href="/assets/base.css?v=202612290421"><link rel="stylesheet" href="/assets/d.css?v=202612290421">
 <style>
 .top{padding:160px var(--s6) var(--s6);max-width:1280px;margin:0 auto}
 .lang{display:inline-flex;background:#fff;border-radius:40px;padding:var(--s1);margin-top:var(--s6)}
@@ -54,7 +54,7 @@
 <section class="pack" id="pack"></section>
 <div class="dim" id="dim"></div>
 <div class="sheet" id="sh"><button class="x" id="sx">Close</button><div class="big" id="sb"><img id="si" alt=""></div><div><span class="kick" id="sk"></span><h2 id="st"></h2><div class="dl" id="sd"></div><p id="sp"></p></div></div>
-<script src="/assets/js/brand.js?v=202612290410"></script><script src="/assets/js/live.js?v=202612290410"></script><script src="/assets/js/jelly.js?v=202612290410"></script>
+<script src="/assets/js/brand.js?v=202612290421"></script><script src="/assets/js/live.js?v=202612290421"></script><script src="/assets/js/jelly.js?v=202612290421"></script>
 <script>
 J.nav();document.fonts.ready.then(()=>J.wobble('.wob'));
 /* English only. All 24 first stickers free (CC 12-27 07:42Z). All 50 free (CC 12-28 22:58Z: the 26 new ones too). PAID=true: the first FREE stickers are free, the full set is a paid pack (not on sale yet, no payment). */
@@ -65,7 +65,8 @@ const ZH='你好呀 来啦来啦 好耶 晚安 击个掌 开心 哈哈哈 偷偷
 const BG=['#fff','var(--sky)','var(--mint)','var(--lilac)','var(--cream)','#fff'];
 /* Packs: everyday (F/EN above) + seasonal. Add a pack here: files in /assets/stk/<dir>/{gif,sticker,thumb}, zip in /assets/stk/. */
 const NY=[["ny01-happy-new-year", "Happy New Year!"], ["ny02-happy-2027", "Happy 2027!"], ["ny03-countdown", "3, 2, 1…"], ["ny04-hello-2027", "Hello, 2027"], ["ny05-bye-2026", "Bye, 2026"], ["ny06-cheers", "Cheers!"], ["ny07-midnight-hug", "Midnight hug"], ["ny08-toot-toot", "Toot toot!"], ["ny09-shine-bright", "Shine bright"], ["ny10-ooooh", "Ooooh!"], ["ny11-thats-it", "That's it?"], ["ny12-wake-me-at-12", "Wake me at 12"], ["ny13-new-year-new-me", "New year, new me"], ["ny14-gym-day-1", "Gym, day 1"], ["ny15-gym-day-2", "Gym, day 2"], ["ny16-big-plans", "Big plans"], ["ny17-good-fortune", "Good fortune"], ["ny18-make-a-wish", "Make a wish"], ["ny19-more-naps", "More naps!"], ["ny20-thanks-2026", "Thanks, 2026!"], ["ny21-see-you-next-year", "See you next year!"], ["ny22-my-party", "My party"], ["ny23-so-full", "So full…"], ["ny24-back-to-work", "Back to work…"], ["ny25-say-2027", "Say 2027!"], ["ny26-lets-go", "Let's go!"], ["ny27-best-wishes", "Best wishes"], ["ny28-for-you", "For you!"], ["ny29-out-with-the-old", "Out with the old"], ["ny30-cozy-new-year", "Cozy new year"]];
-const PK=[{id:'everyday',name:'Everyday',n:50},{id:'new-year',name:'New Year 2027',n:30,dir:'ny27',items:NY,zip:'/assets/stk/KimoPlay-NewYear-2027.zip',size:'19 MB',fly:[0,1,5,6,17,25],kick:'New Year 2027',h:'Ring it in.',p:'All 30 New Year stickers in one download: colour GIFs plus see-through stickers.'}];
+const XM=[["xm01-merry-christmas", "Merry Christmas!"], ["xm02-ho-ho-ho", "Ho ho ho!"], ["xm03-jingle-jingle", "Jingle jingle!"], ["xm04-let-it-snow", "Let it snow"], ["xm05-mistletoe", "Mistletoe!"], ["xm06-i-was-nice", "I was nice!"], ["xm07-oh-deer", "Oh, deer!"], ["xm08-all-tangled-up", "All tangled up"], ["xm09-im-stuck", "I'm stuck!"], ["xm10-for-santa", "For Santa…"], ["xm11-secret-santa", "Secret Santa"], ["xm12-ugly-sweater", "Ugly sweater"], ["xm13-o-christmas-tree", "O Christmas tree"], ["xm14-snow-angel", "Snow angel"], ["xm15-snowball", "Snowball!"], ["xm16-hot-cocoa", "Hot cocoa"], ["xm17-warm-hugs", "Warm hugs"], ["xm18-socks-again", "Socks again…"], ["xm19-is-it-time-yet", "Is it time yet?"], ["xm20-wheeee", "Wheeee!"], ["xm21-my-twin", "My twin!"], ["xm22-who-bit-me", "Who bit me?!"], ["xm23-happy-holidays", "Happy holidays!"], ["xm24-bye-christmas", "Bye, Christmas…"]];
+const PK=[{id:'everyday',name:'Everyday',n:50},{id:'new-year',name:'New Year 2027',n:30,dir:'ny27',items:NY,zip:'/assets/stk/KimoPlay-NewYear-2027.zip',size:'19 MB',fly:[0,1,5,6,17,25],kick:'New Year 2027',h:'Ring it in.',p:'All 30 New Year stickers in one download: colour GIFs plus see-through stickers.'},{id:'christmas',name:'Christmas',n:24,dir:'xm26',items:XM,zip:'/assets/stk/KimoPlay-Christmas.zip',size:'16 MB',fly:[0,1,2,4,12,20],kick:'Christmas',h:'Jingle all the way.',p:'All 24 Christmas stickers in one download: colour GIFs plus see-through stickers.'}];
 let PI=Math.max(0,PK.findIndex(k=>'#'+k.id===location.hash)),Q=()=>PK[PI];
 let L='en',rows=[];
 const T=(en,zh)=>L==='zh'?zh:en,src=(i,k)=>Q().dir?`/assets/stk/${Q().dir}/${k==='gif'?'thumb':k}/${Q().items[i][0]}.gif`:`/assets/stk/${L}/${k}/${F[i]}.${k==='png'?'png':k}`,
@@ -92,4 +93,4 @@ document.getElementById('wall').onclick=e=>{const k=e.target.closest('.st');if(!
  document.getElementById('sp').textContent=lock||wait?'':T('On iPhone, tap Save GIF, then share it or add it to Photos. In chats, paste it like any picture.','在手机上点「保存 GIF」，再分享或存到相册。聊天时像发图片一样发出去就行。');
  sh.classList.add('open');dim.classList.add('on')};
 document.getElementById('sx').onclick=close;dim.onclick=close;
-</script><script src="/assets/js/cursor.js?v=202612290410"></script></body></html>
+</script><script src="/assets/js/cursor.js?v=202612290421"></script></body></html>
