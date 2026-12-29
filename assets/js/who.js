@@ -8,7 +8,8 @@ W.C=function(root){
   ['Who are Hana and Kiko?',[[0,'I am Hana, the loud flower.'],[1,'I am Kiko, the lucky lemon.']]],
   ['What do you make?',[[1,'Small games you learn in one tap.'],[0,'And we star in every single one!']]],
   ['Why so small?',[[0,'So you can play one while the kettle boils.'],[1,'Then one more. Then one more.']]],
-  ['Are you always this happy?',[[1,'Mostly. Snacks help.'],[0,'And naps. Naps help a lot.']]]];
+  ['Are you always this happy?',[[1,'Mostly. Snacks help.'],[0,'And naps. Naps help a lot.']]],
+  ['Can I send you an idea?',[[1,'Yes please! We read every one.'],[0,'Pick a sticker and tell us: <a href="/say-hi/" style="text-decoration:underline">Say hi</a>']]]];
  const log=root.querySelector('#cl'),qs=root.querySelector('#cq');let busy=0;
  const av=l=>`<svg class="av" viewBox="-70 -150 140 150" data-l="${l}"></svg>`;
  const add=(l,txt,me)=>{const d=document.createElement('div');d.className='msg '+(me?'me':'l'+l);d.innerHTML=me?`<p>${txt}</p>`:`${av(l)}<p><b>${l?'Kiko':'Hana'}</b>${txt}</p>`;log.appendChild(d);log.scrollTop=log.scrollHeight;return d};
