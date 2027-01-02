@@ -48,7 +48,8 @@ window.KD={
  G:[
   {n:'Tidy On Call',id:'6847886916',live:false,slug:'tidy-on-call',s:'Sort & Organize',k:'tidy',c:'#ffe1c4',d:'Messy rooms, one tap at a time. Sort every item into the right box before the tray fills up.'},
   {n:'City Rush',id:'6851384909',live:false,slug:'city-rush',s:'Traffic Escape & Color Sort',k:'cr',c:'#cfe6ff',d:'Clear the jam. Send each bus out in the right order and match every rider to their colour.'},
-  {n:'Woofzip!',live:false,slug:'woofzip',s:'One-Line Dog Walk Puzzle',k:'woofzip',big:'woofzip-icon',c:'#ffc2d4',d:'Walk the dog in one line and fill every tile. Meet new dogs on the way, and take a new walk every day.'}
+  {n:'Woofzip!',live:false,slug:'woofzip',s:'One-Line Dog Walk Puzzle',k:'woofzip',big:'woofzip-icon',c:'#ffc2d4',d:'Walk the dog in one line and fill every tile. Meet new dogs on the way, and take a new walk every day.'},
+  {n:'HammyPack',live:false,slug:'hammypack',s:'Moving Puzzle',k:'hammypack',big:'hammypack-icon',c:'#c9ead0',d:'Meet a hamster family of movers. Load the truck, make every last thing fit, and drive it all to a new front door.'}
  ],
  price:v=>v?'C$'+(v%1?v.toFixed(2):v):'Free'
 };
