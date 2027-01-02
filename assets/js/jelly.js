@@ -14,7 +14,7 @@ J.nav=function(){const here=document.body.dataset.page;
  const ds=document.getElementById('ds');document.getElementById('dm').onclick=()=>ds.classList.add('open');document.getElementById('dc').onclick=()=>ds.classList.remove('open');
  const off=Array(10).fill(0).map(()=>J.spring(.08,.86)),bt=document.getElementById('dm');let poke=0;bt.addEventListener('pointerenter',()=>poke=1);
  (function f(ts){const t=ts/1000,v=J.vel();off.forEach((s,i)=>{s.t=Math.sin(t*2+i*1.7)*2.5+(poke?(i%2?9:-6):0)+Math.max(-10,Math.min(10,v*.4))*Math.sin(i);s.step()});poke=0;document.getElementById('dmp').setAttribute('d',J.blob(0,0,46,off.map(s=>s.x)));requestAnimationFrame(f)})(0);
- document.body.insertAdjacentHTML('beforeend',`<footer class="dfoot"><span>&copy; ${new Date().getFullYear()} KimoPlay Inc.</span><span class="soc"><a href="https://www.youtube.com/@kimoplay_world" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@kimoplay_land" rel="noopener">TikTok</a></span><span>Small games. Big smiles.</span></footer>`);
+ document.body.insertAdjacentHTML('beforeend',`<footer class="dfoot"><span>&copy; ${new Date().getFullYear()} KimoPlay Inc.</span><span class="soc"><a href="https://www.youtube.com/@kimoplay_world" rel="noopener">YouTube</a><a href="https://www.tiktok.com/@kimoplay_world" rel="noopener">TikTok</a></span><span>Small games. Big smiles.</span></footer>`);
 };
 /* words that wobble with scroll speed */
 J.wobble=function(sel){const els=[...document.querySelectorAll(sel)];els.forEach(el=>{el.innerHTML=el.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ')});
